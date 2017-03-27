@@ -1,1 +1,1 @@
-Welcome to the swe-ucla-website wiki!
+A wiki on how to maintain and update the SWE Website for future SWE Webmasters
