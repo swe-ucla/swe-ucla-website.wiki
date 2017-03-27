@@ -1,5 +1,3 @@
-# Introduction
-
 The new SWE website is built with [Middleman](https://middlemanapp.com/). Middleman is a Ruby-based framework that serves as a static site generator. A *static site* is a website that is not dynamic and is strictly built off of HTML/CSS/Javascript. The SEASnet server that hosts our website does not support dynamic web pages that are used to build sites that rely on PHP (IE WordPress sites) and other languages. 
 
 The main issue with building a static site from scratch is that a lot of code is repeated everywhere. Our old site had pages upon pages of HTML/CSS that was repeated without maintenance. With Middleman, we can create custom HTML/CSS but only define it one place. The section below gives a brief overview of how Middleman facilates this type of design. 
