@@ -1,5 +1,3 @@
-# Overview of Files
-
 `build`: The build folder contains the latest builds everytime you edit a file. The build folder is what we deploy to our main site. 
 
 `data`: The data folder contains all our data files used for announcements, board member info, and sponsors.
