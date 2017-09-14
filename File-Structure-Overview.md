@@ -27,6 +27,8 @@
 
 `source/_mailchimp.haml`: The mail chimp partial used on the front page. 
 
+`source/_mailchimp_gradswe.haml`: The mail chimp partial for the grad swe newsletter sign-up
+
 `source_nav.haml`: The navigation bar partial. 
 
 #### Additional Pages
